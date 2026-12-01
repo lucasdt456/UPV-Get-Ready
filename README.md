@@ -108,4 +108,4 @@ uv run streamlit run app.py
 
 ## 👤 Autor
 
-- **Lucas** — [GitHub](https://github.com/lucasdt456) · `virgillitolucas430@gmail.com`
+- **Lucas**
