@@ -1,6 +1,6 @@
 # 🎓 UPV Get Ready (`upv-scraper-project`)
 
-Aplicación web desarrollada con **Streamlit** para ayudar al estudiantado de la **Universitat Politècnica de València (UPV)** a explorar las asignaturas de su titulación, extraer automáticamente sus guías docentes y generar una planificación de estudio personalizada mediante Inteligencia Artificial.
+Aplicación web desarrollada con **Streamlit** para ayudar a cualquier estudiante / futuro estudiante de la **Universitat Politècnica de València (UPV)** a explorar las asignaturas de su titulación, extraer automáticamente sus guías docentes y generar una planificación de estudio personalizada mediante Inteligencia Artificial.
 
 ---
 
